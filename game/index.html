@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LANTERNFALL — Ember &amp; Tide Duel</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="app">
+  <section id="title-screen" class="screen">
+    <div class="title-lanterns">🏮 🔥 🌊 🌿 💨 🏮</div>
+    <h1>LANTERNFALL</h1>
+    <p class="subtitle">EMBER &amp; TIDE DUEL</p>
+    <p class="tagline">Out-duel the Keeper of the Drowned Stair.<br>
+      Chain one suit to build Combo. Counter his suit for ×1.5 damage.<br>
+      Read his telegraphed intent — then break it.</p>
+    <div class="suit-row">
+      <span class="suit-chip ember">▲ EMBER beats GROVE</span>
+      <span class="suit-chip grove">◆ GROVE beats GALE</span>
+      <span class="suit-chip gale">✦ GALE beats TIDE</span>
+      <span class="suit-chip tide">● TIDE beats EMBER</span>
+    </div>
+    <button id="start-btn" class="big-btn">▶ &nbsp;LIGHT THE STAIR — DUEL!</button>
+    <p class="keys">Mouse: click a card &nbsp;·&nbsp; Keys 1–8: play card &nbsp;·&nbsp; Enter: end turn</p>
+  </section>
+
+  <section id="table-screen" class="screen hidden">
+    <header id="foe-bar"></header>
+    <div id="foe-hand" class="hand-row"></div>
+    <div id="arena">
+      <div id="intent"></div>
+      <div id="played-zone"></div>
+      <div id="log"></div>
+    </div>
+    <div id="player-hand" class="hand-row"></div>
+    <footer id="player-bar"></footer>
+  </section>
+
+  <section id="end-screen" class="screen hidden"></section>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
