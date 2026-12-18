@@ -1,4 +1,4 @@
-// LANTERNFALL hand-in: copy game/ + screenshots/ to the output dir, write dossier.
+// SIGIL LEGENDS hand-in: copy game/ + screenshots/ to the output dir, write dossier.
 import { cpSync, mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -19,4 +19,4 @@ writeFileSync(
     game_max_bytes: 50331648,
   }),
 );
-console.log("LANTERNFALL dossier written to", out);
+console.log("SIGIL LEGENDS dossier written to", out);
